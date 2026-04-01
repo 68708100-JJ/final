@@ -8,7 +8,7 @@ header("Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers
 $host = "localhost";
 $username = "root";
 $password = "";
-$dbname = "ชื่อฐานข้อมูลของคุณ";
+$dbname = "db_product";
 
 
 try {
